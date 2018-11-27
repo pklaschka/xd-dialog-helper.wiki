@@ -1,1 +1,6 @@
-WIP
+```javascript
+{
+  type: DialogHelper.HR,
+  id: 'hr',
+}
+```
