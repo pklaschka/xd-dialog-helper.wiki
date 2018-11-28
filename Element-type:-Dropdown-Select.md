@@ -13,8 +13,6 @@
       value: 'opt2'
     }
   ],
-  htmlAttributes: {
-    value: 'opt1'
-  }
+  value: 'opt1'
 }
 ```
