@@ -1,8 +1,8 @@
-- [Home](https://github.com/pklaschka/xd-dialog-helper/wiki)
-- **[:dart: TL;DR for advanced developers](https://github.com/pklaschka/xd-dialog-helper/wiki/TL;DR)**
-- [Integrating the library](https://github.com/pklaschka/xd-dialog-helper/wiki/Integrating-the-library)
-- [`DialogHelper.showDialog()`](https://github.com/pklaschka/xd-dialog-helper/wiki/DialogHelper.showDialog())
-- **Element types**
+- [:house: Home](https://github.com/pklaschka/xd-dialog-helper/wiki)
+- [:dart: TL;DR for advanced developers](https://github.com/pklaschka/xd-dialog-helper/wiki/TL;DR)
+- [:file_folder: Integrating the library](https://github.com/pklaschka/xd-dialog-helper/wiki/Integrating-the-library)
+- [:star: `DialogHelper.showDialog()`](https://github.com/pklaschka/xd-dialog-helper/wiki/DialogHelper.showDialog())
+- **:slot_machine: Element types**
   - [Heading](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Heading)
   - [Text](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Text)
   - [Rule `<hr>`](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Rule)
@@ -11,4 +11,5 @@
   - [Checkbox](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Checkbox)
   - [Dropdown/Select](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Dropdown-Select)
   - [Slider](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Slider)
-- [Dialog Configuration options](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration)
+- [:page_with_curl: Dialog Configuration options](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration)
+- [:tada: Examples](https://github.com/pklaschka/xd-dialog-helper/wiki/Examples)
