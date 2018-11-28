@@ -1,6 +1,6 @@
 - [Home](https://github.com/pklaschka/xd-dialog-helper/wiki)
 - [Integrating the library](https://github.com/pklaschka/xd-dialog-helper/wiki/Integrating-the-library)
-- [`DialogHelper.showDialog()` – an overview](https://github.com/pklaschka/xd-dialog-helper/wiki/DialogHelper.showDialog())
+- [`DialogHelper.showDialog()`](https://github.com/pklaschka/xd-dialog-helper/wiki/DialogHelper.showDialog())
 - Element types
   - [Heading](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Heading)
   - [Text](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Text)
