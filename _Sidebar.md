@@ -3,7 +3,7 @@
 - [`DialogHelper.showDialog()` – an overview](https://github.com/pklaschka/xd-dialog-helper/wiki/DialogHelper.showDialog())
 - Element types
   - [Heading](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type:-Heading)
-  - [Text](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type:-Text-Description)
+  - [Text](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type:-Text)
   - [Rule `<hr>`](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type:-Rule)
   - [Text field](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type:-Text-field)
   - [Textarea](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type:-Textarea)
