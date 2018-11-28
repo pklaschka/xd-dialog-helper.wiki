@@ -1,7 +1,8 @@
 - [Home](https://github.com/pklaschka/xd-dialog-helper/wiki)
+- **[:dart: TL;DR for advanced developers](https://github.com/pklaschka/xd-dialog-helper/wiki/TL;DR)**
 - [Integrating the library](https://github.com/pklaschka/xd-dialog-helper/wiki/Integrating-the-library)
 - [`DialogHelper.showDialog()`](https://github.com/pklaschka/xd-dialog-helper/wiki/DialogHelper.showDialog())
-- Element types
+- **Element types**
   - [Heading](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Heading)
   - [Text](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Text)
   - [Rule `<hr>`](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Rule)
