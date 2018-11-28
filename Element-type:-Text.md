@@ -1,6 +1,6 @@
 ```javascript
 {
-  type: DialogHelper.DESCRIPTION,
+  type: DialogHelper.TEXT,
   id: 'moin',
   label: 'test'
 }
