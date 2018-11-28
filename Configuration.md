@@ -30,6 +30,31 @@ Some parameters can also be callback functions. To specify these, a syntax like 
 
 ## Configuration option reference
 #### `okButtonText: string = 'Ok'`
-With the `okButtonText` (which must be a string) sets the text on the blue CTA-Button in the footer of the dialog. If none is specified, 'Ok' will get used, but it is recommended (or maybe even required) for plugins to use clear text for submission to the Discover Plugins panel (see https://adobexdplatform.com/plugin-docs/reference/ui/elements/buttons.html#use-clear-text), so you should probably replace that text to something clearer.
+With the `okButtonText` (which must be a string) sets the text of the blue CTA-Button in the footer of the dialog. If none is specified, 'Ok' will get used, but it is recommended (or maybe even required) for plugins to use clear text for submission to the Discover Plugins panel (see https://adobexdplatform.com/plugin-docs/reference/ui/elements/buttons.html#use-clear-text), so you should probably replace that text to something clearer.
 
 #### `cancelButtonText: string = 'Cancel'`
+With the `cancelButtonText` (which must be a string) sets the text of the gray cancel button in the footer. By default (i.e. if no other value is specified), the button will say 'Cancel'.
+
+#### `css: string = ''`
+Custom CSS styles that get applied to the dialog. If you specify them, they will be injected into a style node which is a direct child of the dialog.
+
+#### `width: number = 360`
+The width of the dialog in px. If none is specified, the dialog will be 360px wide.
+
+#### `onBeforeShow: (dialogElement: HTMLDialogElement, elements: Object) => void`
+A callback that gets triggered just before the dialog gets shown (when its contents were already created). Here, you can inject some custom behaviour if you want to.
+
+The `dialogElement` parameter contains the `HTMLDialogElement` of the dialog, which serves as the root to your dialog (containing a `<form>` element and a `style` element as its direct children).
+
+The `elements` parameter contains references to all the HTML input (or other) elements created for your content elements. This is done in a key-value-pair way where the `id` specified for the content element serves as key.
+
+For example, if you had one `DialogHelper.TEXT` element with an `id` of `'myText'` and a `DialogHelper.TEXT_INPUT` element with an `id` of `'myInput'`, the passed object would look something like this:
+
+```javascript
+{
+    'myText':  {...}, // The paragraph (<p>) element of the text
+    'myInput': {...} // The input (<input>) element
+}
+```
+
+So that `elements['myInput']` would give you a reference to the text input element (allowing you to further manipulate it in any way you see fit).
