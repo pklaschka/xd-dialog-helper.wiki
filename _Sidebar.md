@@ -10,4 +10,4 @@
   - [Checkbox](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Checkbox)
   - [Dropdown/Select](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Dropdown-Select)
   - [Slider](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Slider)
-- [Configuration options](https://github.com/pklaschka/xd-dialog-helper/wiki/Configuration)
+- [Dialog Configuration options](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration)
