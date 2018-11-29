@@ -25,7 +25,7 @@ async function myDialogFunction(selection) {
 
 With this, you could already open a dialog that looks something like this:
 
-TODO: [image of the sample dialog]
+![screenshot of the dialog](img/dialog-1.png)
 
 While that might look a bit intimidating at first, I can guarantee you that it will make sense after having read this page.
 
