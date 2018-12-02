@@ -39,8 +39,7 @@ All element types are represented by static constants defined in the `DialogHelp
 * `DialogHelper.HEADER` for headlines (dividing your dialog into sections) 
 * `DialogHelper.TEXT` for plain text 
 * `DialogHelper.HR` for a horizontal rule (`<hr>`) 
-* `DialogHelper.TEXT_INPUT` for a text field (allowing users to input text) 
-* `DialogHelper.TEXT_INPUT` for a text field (allowing users to input text) 
+* `DialogHelper.TEXT_INPUT` for a text field (allowing users to input text)
 * `DialogHelper.TEXTAREA` for a text area (allowing users to input multiline text) 
 * `DialogHelper.SELECT` for a dropdown/select box (allowing users to choose one of multiple options) 
 * `DialogHelper.SLIDER` for a slider (allowing users to input numerical values in a specified range) 
