@@ -152,7 +152,7 @@ Please note, that – except for checkboxes – all types will have their real v
 Now that you've created your first dialog, here are the technical details for the parameters:
 
 #### `id: string`
-A unique identifier for the dialog (unique in the scope of the plugin). This gets used as an `id` for the dialog element (`<dialog id="[id]">[...]</dialog>`) and besides things in the background making it necessary for it to be unique also gets used to identify the dialog when applying style sheets.
+A unique identifier for the dialog (unique in the scope of the plugin). This gets used as an `id` for the dialog element (`<dialog id="[dialog-id]-[id]">[...]</dialog>`) and besides things in the background making it necessary for it to be unique also gets used to identify the dialog when applying style sheets.
 
 This will also be important later when there are options like having previous values as initial values etc.
 
