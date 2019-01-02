@@ -6,7 +6,7 @@ const DialogHelper = require('xd-dialog-helper');
 ```
 If you haven't, please refer to the ["integration" section](https://github.com/pklaschka/xd-dialog-helper/wiki/Integrating-the-library#using-the-library) of the Wiki.
 
-### `async DialogHelper.showDialog(id,title,contents,options)`
+### `async DialogHelper.showDialog(id,title,contents?,options?)`
 The library basically consists of one main (asynchronous) method: `DialogHelper.showDialog(id: string, title: string, contents: Array<contentElement>, options: Object): Promise<Object>`.
 
 Because there are many different options, some of them are described on other pages of this Wiki (e.g., [Dialog Configuration](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration) for the a detailed descriptions of all the possible parameters of the `options` configuration object).
