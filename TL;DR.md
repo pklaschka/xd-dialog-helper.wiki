@@ -17,8 +17,8 @@ There's one main method: `DialogHelper.showDialog(...): Promise<Object>`.
 There are 4 parameters:
 1. `id: string` – A string identifying this individual dialog (must be unique for one kind of dialog in a plugin)
 2. `title: string` – The title that gets shown as `<h1>` on the top of the dialog
-3. `contents: Array<Object>` – An array containing the content elements of the modal (see below)
-4. `options: Object` – An object to pass further configuration details for the dialog. For a detailed reference on all the available options, take a look at [Dialog Configuration](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration)
+3. `contents?: Array<Object>` – An array containing the content elements of the modal (see below)
+4. `options?: Object` – An object to pass further configuration details for the dialog. For a detailed reference on all the available options, take a look at [Dialog Configuration](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration)
 
 ## Content Elements
 Content elements get specified in the `contents` parameter of `showDialog(...)`. These are objects that represent content elements (text inputs, texts, sliders, checkboxes etc.) which get shown in the dialog in the vertical order they're represented in in the array.
