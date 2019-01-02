@@ -159,7 +159,7 @@ This will also be important later when there are options like having previous va
 #### `title: string`
 The title of the modal. This gets displayed as `<h1>` at the top of any modal and serves as the modal's title. Since this string gets "inserted" with `innerHTML`, it is also possible to inject HTML (`<strong>` etc.) here.
 
-#### `contents: Array<Object>`
+#### `contents?: Array<Object>`
 An array representing all the content elements of the dialog. They will get displayed from top to bottom in the order they're listed in the array. For more information regarding a specific content type (required and optional properties etc.), please refer to the individual type's section:
   - [Heading](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Heading)
   - [Text](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Text)
@@ -170,5 +170,5 @@ An array representing all the content elements of the dialog. They will get disp
   - [Dropdown/Select](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Dropdown-Select)
   - [Slider](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Slider)
 
-#### `options: Object`
+#### `options?: Object`
 Since the `options` object has quite a lot of options with which you can configure your dialogs to fit your needs, this gets covered on an own page. Therefore, please refer to [Dialog configuration](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration) for that.
