@@ -8,7 +8,8 @@ const DialogHelper = require('xd-dialog-helper');
 ```
 If you haven't, please refer to the ["integration" section](https://github.com/pklaschka/xd-dialog-helper/wiki/Integrating-the-library#using-the-library) of the Wiki.
 
-## `async DialogHelper.showDialog(id,title,contents,options)`
+
+## `async DialogHelper.showDialog(id,title,contents?,options?)`
 The library basically consists of one main (asynchronous) method: `DialogHelper.showDialog(id: string, title: string, contents: Array<contentElement>, options: Object): Promise<Object>`.
 
 Because there are many different options, some of them are described on other pages of this Wiki (e.g., [Dialog Configuration](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration) for the a detailed descriptions of all the possible parameters of the `options` configuration object).
@@ -51,7 +52,6 @@ To identify the type of an element, there are constants defined in the `DialogHe
 * `DialogHelper.HEADER` for headlines (dividing your dialog into sections) 
 * `DialogHelper.TEXT` for plain text 
 * `DialogHelper.HR` for a horizontal rule (`<hr>`) 
-* `DialogHelper.TEXT_INPUT` for a text field (allowing users to input text) 
 * `DialogHelper.TEXT_INPUT` for a text field (allowing users to input text) 
 * `DialogHelper.TEXTAREA` for a text area (allowing users to input multiline text) 
 * `DialogHelper.SELECT` for a dropdown/select box (allowing users to choose one of multiple options) 
@@ -155,14 +155,14 @@ Please note, that – except for checkboxes – all types will have their real v
 Now that you've created your first dialog, here are the technical details for the parameters:
 
 #### `id: string`
-A unique identifier for the dialog (unique in the scope of the plugin). This gets used as an `id` for the dialog element (`<dialog id="[id]">[...]</dialog>`) and besides things in the background making it necessary for it to be unique also gets used to identify the dialog when applying style sheets.
+A unique identifier for the dialog (unique in the scope of the plugin). This gets used as an `id` for the dialog element (`<dialog id="[dialog-id]-[id]">[...]</dialog>`) and besides things in the background making it necessary for it to be unique also gets used to identify the dialog when applying style sheets.
 
 This will also be important later when there are options like having previous values as initial values etc.
 
 #### `title: string`
 The title of the modal. This gets displayed as `<h1>` at the top of any modal and serves as the modal's title. Since this string gets "inserted" with `innerHTML`, it is also possible to inject HTML (`<strong>` etc.) here.
 
-#### `contents: Array<Object>`
+#### `contents?: Array<Object>`
 An array representing all the content elements of the dialog. They will get displayed from top to bottom in the order they're listed in the array. For more information regarding a specific content type (required and optional properties etc.), please refer to the individual type's section:
   - [Heading](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Heading)
   - [Text](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Text)
@@ -173,5 +173,5 @@ An array representing all the content elements of the dialog. They will get disp
   - [Dropdown/Select](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Dropdown-Select)
   - [Slider](https://github.com/pklaschka/xd-dialog-helper/wiki/Element-type-–-Slider)
 
-#### `options: Object`
+#### `options?: Object`
 Since the `options` object has quite a lot of options with which you can configure your dialogs to fit your needs, this gets covered on an own page. Therefore, please refer to [Dialog configuration](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration) for that.
