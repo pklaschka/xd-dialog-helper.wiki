@@ -87,3 +87,67 @@ function myFunction(selection) {
 }
 ```
 
+
+## Asynchronous example
+
+#### Description
+
+An example demonstrating the usage of async/await in order to perform asynchronous code after the dialog and also allow to make edits to the `scenegraph` afterwards.
+
+#### Code
+
+```javascript
+const DialogHelper = require('xd-dialog-helper');
+
+async function myFunction(selection) {
+    try {
+        const result = await DialogHelper.showDialog('replace-text-dialog', 'Replace text', [
+            {
+                type: DialogHelper.HR,
+                id: 'myHR'
+            },
+            {
+                type: DialogHelper.TEXT,
+                id: 'explanation',
+                label: 'Just enter the text you want to replace and the one you want to replace it with and hit the "Replace text" button below.'
+            },
+            {   
+                type: DialogHelper.TEXT_INPUT,
+                id: 'match',
+                label: 'Find'
+            },
+            {
+                type: DialogHelper.TEXT_INPUT,
+                id: 'replace',
+                label: 'Replace with'
+            },
+            {
+                type: DialogHelper.CHECKBOX,
+                id: 'caseInsensitive',
+                label: 'Ignore casing',
+                value: false
+            }
+        ], {
+            okButtonText: 'Replace text'
+        });
+        
+        // now, result is the object containing all the values
+        await someExampleAsynchronousFunction(); // wait for 2 seconds
+        selection.items[0].text = selection.items[0].text.split(results.match).join(results.replace); // Replace all isntances of results.match with results.replace in the first selected layer
+    } catch (e) {
+        // The dialog got canceled by the user.
+    }
+    
+}
+
+/**
+ * A sample asynchronous function, could also be a network request, some file I/O stuff or anything else
+ * Holds the execution of code for two seconds.
+ */
+function someExampleAsynchronousFunction() {
+    return new Promise((resolve) => {
+        setTimeout(resolve, 2000);
+    })
+}
+```
+
