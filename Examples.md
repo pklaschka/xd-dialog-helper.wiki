@@ -1,8 +1,6 @@
 # Examples
 Some examples of how certain UIs can be achieved (and used).
 
-[TOC]
-
 ## Hello xd-dialog-helper
 #### Screenshot
 TODO: [screenshot]

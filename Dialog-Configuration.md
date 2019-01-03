@@ -16,8 +16,6 @@ DialogHelper.showDialog('dialogID', 'My dialog', [
 
 There are many different parameters that can get set here, so below, you'll find a list explaining all of them.
 
-[TOC]
-
 ## How to read the reference
 It is important to note that all parameters are completely optional. Therefore, this won't be explicitly mentioned below.
 

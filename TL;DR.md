@@ -2,8 +2,6 @@
 
 Since this library should also make using dialogs accessible for developers who are still more at a beginner level, the explanations can be quite lengthy at times. If you already know how to develop plugins, this page might be right for you.
 
-[TOC]
-
 ## Installing the plugin
 1. If you use npm in your plugin, use `npm install xd-dialog-helper`
 2. Else, copy the dialog-helper.js file into your project
