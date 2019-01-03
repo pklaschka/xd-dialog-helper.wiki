@@ -2,6 +2,8 @@
 
 Since this library should also make using dialogs accessible for developers who are still more at a beginner level, the explanations can be quite lengthy at times. If you already know how to develop plugins, this page might be right for you.
 
+[TOC]
+
 ## Installing the plugin
 1. If you use npm in your plugin, use `npm install xd-dialog-helper`
 2. Else, copy the dialog-helper.js file into your project
@@ -39,7 +41,6 @@ All element types are represented by static constants defined in the `DialogHelp
 * `DialogHelper.HEADER` for headlines (dividing your dialog into sections) 
 * `DialogHelper.TEXT` for plain text 
 * `DialogHelper.HR` for a horizontal rule (`<hr>`) 
-* `DialogHelper.TEXT_INPUT` for a text field (allowing users to input text) 
 * `DialogHelper.TEXT_INPUT` for a text field (allowing users to input text) 
 * `DialogHelper.TEXTAREA` for a text area (allowing users to input multiline text) 
 * `DialogHelper.SELECT` for a dropdown/select box (allowing users to choose one of multiple options) 

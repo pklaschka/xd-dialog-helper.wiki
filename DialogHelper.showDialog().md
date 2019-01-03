@@ -1,3 +1,5 @@
+[TOC]
+
 Now that we've successfully integrated the library in our plugin, we can get to the "good stuff": Presenting a dialog (this – after all – is what this library is about).
 
 We assume that you've already established a reference to the helper with the name `DialogHelper` by something like
@@ -6,7 +8,7 @@ const DialogHelper = require('xd-dialog-helper');
 ```
 If you haven't, please refer to the ["integration" section](https://github.com/pklaschka/xd-dialog-helper/wiki/Integrating-the-library#using-the-library) of the Wiki.
 
-### `async DialogHelper.showDialog(id,title,contents,options)`
+## `async DialogHelper.showDialog(id,title,contents,options)`
 The library basically consists of one main (asynchronous) method: `DialogHelper.showDialog(id: string, title: string, contents: Array<contentElement>, options: Object): Promise<Object>`.
 
 Because there are many different options, some of them are described on other pages of this Wiki (e.g., [Dialog Configuration](https://github.com/pklaschka/xd-dialog-helper/wiki/Dialog-Configuration) for the a detailed descriptions of all the possible parameters of the `options` configuration object).
@@ -29,7 +31,7 @@ With this, you could already open a dialog that looks something like this:
 
 While that might look a bit intimidating at first, I can guarantee you that it will make sense after having read this page.
 
-##### Let's now take a look at this step by step.
+### Let's now take a look at this step by step.
 
 First, we pass the function an `id` (here `'sampleDialog'`). This is actually more of a technical detail, but it is important that all your dialogs have unique and identifying IDs to work properly (especially when you open multiple different dialogs in your plugin). You'll find more details on the ID in the [Technical Details section](#technical-details).
 
@@ -39,7 +41,7 @@ After that, there's only an empty array and and empty object left, since we don'
 
 If you now let that plugin run, you'll see the dialog from the image above and with that, you've already created your first "Hello World" dialog with this library.
 
-## Content elements
+### Content elements
 Content elements (the things in the array which we left empty for our first example) are pretty much the heart of the library. They represent the building blocks for the main content of any dialog (may that be text, interactive elements like sliders or something else).
 
 At a basic level, content elements (in the `contents` array) get represented as objects that all have a `type`, an `id` (to later refer to them) and – depending on the type – maybe some other properties like a `label` of a slider or similar.
@@ -103,7 +105,7 @@ When we now run the plugin, our dialog looks something like this:
 
 TODO: [image of dialog in stage 2]
 
-## Results of the dialog
+### Results of the dialog
 
 Now that we've created a dialog that asks the user for his name, the last step to making our dialog useful requires us to read the results. This – thanks to the library – is one of the easiest aspects of the process.
 
@@ -148,7 +150,7 @@ will
 
 Please note, that – except for checkboxes – all types will have their real value (determined with `element.value`) listed in this results object. However, checkboxes will have the value `true` if they were checked and `false` if they were not.
 
-## Technical details
+### Technical details
 
 Now that you've created your first dialog, here are the technical details for the parameters:
 
