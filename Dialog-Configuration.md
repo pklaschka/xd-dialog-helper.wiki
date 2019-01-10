@@ -46,15 +46,18 @@ A callback that gets triggered just before the dialog gets shown (when its conte
 
 The `dialogElement` parameter contains the `HTMLDialogElement` of the dialog, which serves as the root to your dialog (containing a `<form>` element and a `style` element as its direct children).
 
-The `elements` parameter contains references to all the HTML input (or other) elements created for your content elements. This is done in a key-value-pair way where the `id` specified for the content element serves as key.
+The `elements` parameter contains references to all the elements created for your content elements (including the wrapper of everything that belongs to the input as well as – if available – the input element itself. This is done in a key-value-pair way where the `id` specified for the content element serves as key.
 
 For example, if you had one `DialogHelper.TEXT` element with an `id` of `'myText'` and a `DialogHelper.TEXT_INPUT` element with an `id` of `'myInput'`, the passed object would look something like this:
 
 ```javascript
 {
-    'myText':  {...}, // The paragraph (<p>) element of the text
-    'myInput': {...} // The input (<input>) element
+    'myText':  { 'wrapper': { /* The wrapper element (i.e. the <p> element) */ } },
+    'myInput': { 
+        'wrapper': { /* The wrapper including the <input> element as well as all the labels etc. (i.e. a <div>) */ },
+        'input':   { /* The actual <input> element, has a value etc. */ }
+    }
 }
 ```
 
-So that `elements['myInput']` would give you a reference to the text input element (allowing you to further manipulate it in any way you see fit).
+So that `elements['myInput'].input` would give you a reference to the text input element (allowing you to further manipulate it in any way you see fit).
