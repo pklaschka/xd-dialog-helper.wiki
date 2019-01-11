@@ -61,3 +61,8 @@ For example, if you had one `DialogHelper.TEXT` element with an `id` of `'myText
 ```
 
 So that `elements['myInput'].input` would give you a reference to the text input element (allowing you to further manipulate it in any way you see fit).
+
+#### `onValidate: (values: Object) => boolean`
+Gets called whenever the values of the input elements of the dialog change. The return value determines if the current values are valid. This determines if the dialog can be closed by either calling `close()` from `onBeforeShow()` or pressing the ok button (which is disabled if the values are deemed invalid).
+
+The `values` parameter contains all the values in a key-value form (they are exactly the same as the values with which the dialog [would resolve](https://github.com/pklaschka/xd-dialog-helper/wiki/DialogHelper.showDialog()#results-of-the-dialog) upon closing or accepting the dialog).
